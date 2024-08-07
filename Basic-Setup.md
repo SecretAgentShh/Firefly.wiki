@@ -50,3 +50,7 @@ To start an existing container
 `$ docker ps-a` shows all the existing containers
 
 Choose the appropriate one and then `$ docker start myflaskms`
+
+To access the container shell
+`$ docker exec -it myflaskms /bin/sh`
+
