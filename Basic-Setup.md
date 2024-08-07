@@ -13,11 +13,12 @@ Feel free to use another name for yourfirefly :)
  Install Flask
  `$ pip install Flask`
 
- Create greet.py or use mine.
+ Create greet.py or use mine (but place it outside the venv as my docker did not recognise it.)
 
 Now to create a requirements file
 `$ pip freeze > requirements.txt`
 
+You can exit the virtual environment and go to the project folder in another terminal and continue these steps.
 Now create the dockerfile or use mine.
 Then build the dockerfile but make sure to start the docker engine first on your system
 `$ docker build -t yourfirefly .`
