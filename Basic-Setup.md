@@ -46,4 +46,7 @@ Then you can stop the container now.
 
 Everytime you make a change, build your dockerfile and then run it. Since it is hard to do this everytime we automate the process and I'll talk about it next Sprint.
 
+To start an existing container
+`$ docker ps-a` shows all the existing containers
 
+Choose the appropriate one and then `$ docker start myflaskms`
