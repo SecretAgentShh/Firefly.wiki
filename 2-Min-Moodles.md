@@ -14,10 +14,11 @@ NOTE: upon inspecting using `$ docker inspect mongo:latest` we find 2 places are
 
 **NOTE 2:**  IMPORTANT 
 If you would like to keep the original defaults of storage then DO NOT RUN HALT POINT as mentioned above. **RUN this instead!**
-`docker run -d -p 2717:27017 -v mongodib:/data/db \
--v mongodib-config:/data/configdb \
+`$ docker run -d -p 2717:27017 -v mongodib:/data/db \ 
+-v mongodib-config:/data/configdb \ 
   --name mydb mongo:latest
 `
+where \ is to signify a new line to the terminal
 
 Verify the container is running \
 `$ docker ps`
