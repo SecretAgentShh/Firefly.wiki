@@ -10,7 +10,7 @@ Now we will take a pre-built image from the Docker Hub for mongodb our db. \
 HALT POINT: Run this container and use -v to persist the data in your local a cool way to ensure containers may come and go but my data remains with me in mongodib\
 `$ docker run -d -p 2717:27017 -v mongodib:/data/db --name mydb mongo:latest`
 
-NOTE: upon inspecting using `$ docker inspect mongo:latest` we find 2 places are used to store volumes at "_/data/db_" and "/_data/configdb_" so you can stop the container and remove the anonymous volume if needed but it is recommended to keep it. BUT if you must remove a volume use `$ docker rm --volumes mydb` after stopping mydb to remove anonymous volumes only!
+NOTE: upon inspecting using `$ docker inspect mongo:latest` we find 2 places are used to store volumes at "_/data/db_" and "/_data/configdb_" so you can stop the container and remove the anonymous volume if needed but it is recommended to keep it. BUT if you must remove a volume use `$ docker rm --volumes mydb` after stopping mydb to remove anonymous volumes only! Named volumes will have to be manually removed as container will be removed.
 
 **NOTE 2:**  IMPORTANT 
 If you would like to keep the original defaults of storage then DO NOT RUN HALT POINT as mentioned above. **RUN this instead!**
